@@ -6,6 +6,6 @@ Robotics · Aerospace · Automotive · Deep Tech · Embedded Systems · Control 
 
 ---
 
-**Languages:** C++ · Python
+**Languages:** C++ · Python · MATLAB
 
 **Tools:** Git · KiCad · ANSYS · Fusion 360
